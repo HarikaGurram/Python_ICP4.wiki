@@ -1,6 +1,6 @@
 Welcome to the Python_ICP4 wiki!
 
-**1.find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.Do you think we should keep this feature?**
+**Question 1.find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.Do you think we should keep this feature?**
 
 **Code:**
  
@@ -11,7 +11,7 @@ Welcome to the Python_ICP4 wiki!
 ![](https://github.com/HarikaGurram/Python_ICP4/blob/master/correlation_output.PNG)
 
 
-**2. Implement Naïve Bayes method using scikit-learn libraryUse dataset available in https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kdUse train_test_splitto create training and testing partEvaluate the model on testing partusing score and classification_report(y_true, y_pred)**
+**Question 2. Implement Naïve Bayes method using scikit-learn libraryUse dataset available in https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kdUse train_test_splitto create training and testing partEvaluate the model on testing partusing score and classification_report(y_true, y_pred)**
 
 **Code:**
 
@@ -23,7 +23,7 @@ Welcome to the Python_ICP4 wiki!
 
 
 
-**3. Implement linear SVMmethodusing scikit libraryUse the samedataset aboveUse train_test_splitto create training and testing partEvaluate the model on testing partusing score and classification_report(y_true, y_pred)Which algorithm you got better accuracy? Can you justify why?**
+**Question 3. Implement linear SVMmethodusing scikit libraryUse the samedataset aboveUse train_test_splitto create training and testing partEvaluate the model on testing partusing score and classification_report(y_true, y_pred)Which algorithm you got better accuracy? Can you justify why?**
 
 **Answer**
 
