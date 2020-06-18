@@ -2,11 +2,16 @@ Welcome to the Python_ICP4 wiki!
 
 **Question 1.find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.Do you think we should keep this feature?**
 
+**Solution:** Using Pandas read the use case data and mapped the 'Sex' column categorical values to numerical values then found correlation of Survived column against Sex column using corr() function.
+Below is the screenshot attached of working code and output.
+
 **Code:**
- 
+
 ![](https://github.com/HarikaGurram/Python_ICP4/blob/master/correlation_code.PNG)
 
 **Output:**
+
+Below is the screenshot for correlation value between ‘survived’ column and ‘sex’ column
 
 ![](https://github.com/HarikaGurram/Python_ICP4/blob/master/correlation_output.PNG)
 
