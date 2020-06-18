@@ -4,7 +4,7 @@ Welcome to the Python_ICP4 wiki!
 
 **Answer:**
 
-By including Sex column in the dataset helps us to better analyze the percentage of males and females survived in the Titanic use case.
+By including Sex column in the dataset helps us to better analyze the percentage of males and females survived  in the Titanic use case and By seeing the value of correlation (0.54 ) , we can include this column in dataset.
 
 **Solution:** 
 
